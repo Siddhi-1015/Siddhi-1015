@@ -34,6 +34,7 @@ class Siddhi:
 
 ### 💧 Water Stress & Conflict Risk Forecasting System
 > AI & ML · Python · Random Forest · SQLite · Gradio · Folium
+Demo Link : ""
 
 An end-to-end AI system predicting water stress and conflict risk
 across **150+ countries** using Machine Learning trained on
@@ -59,7 +60,7 @@ across **150+ countries** using Machine Learning trained on
 
 ### 📱 Real-Time Fitness & Wellness App
 > Android · Python · XML · UI/UX
-
+Demo link : "https://siddhi-1015.github.io/Real-time-Fitness-tracking-and-Disease-monitoring-System/"
 Migrated a multi-module health web application into a mobile
 environment using Android Studio — Calorie, Menstrual, Exercise
 and Meditation trackers with responsive mobile UI.
