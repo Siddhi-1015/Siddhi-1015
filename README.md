@@ -22,9 +22,9 @@ class Siddhi:
     university = "Parul Institute of Engineering & Technology"
     year       = "Final Year (2023–2027)"
     location   = "Vadodara, Gujarat, India"
-    gpa        = "7.93"
+    gpa        = "8.21"
     interests  = ["AI & Machine Learning", "Software Development",
-                  "Data Science", "Cloud Computing"]
+                  "Data Science", "Application Development"]
     currently  = "Building AI systems that solve real-world problems"
 ```
 
