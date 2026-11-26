@@ -51,7 +51,7 @@ across **150+ countries** using Machine Learning trained on
 - Connects water scarcity to armed conflict prediction
 
 [![GitHub](https://img.shields.io/badge/GitHub-View%20Code-181717?style=flat-square&logo=github)](https://github.com/Siddhi-1015/water-stress-forecasting)
-[![Live Demo](https://huggingface.co/spaces/Siddhi-1015/water-stress-conflict-forecasting-system)
+[![Live Demo](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-FFD21E?style=flat-square)](https://huggingface.co/spaces/Siddhi-1015/water-stress-conflict-forecasting-system)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Siddhi-1015/water-stress-forecasting/blob/main/WATER-STRESS-Final.ipynb)
 
 `Python` `scikit-learn` `Gradio` `Folium` `SQLite` `pandas` `matplotlib`
